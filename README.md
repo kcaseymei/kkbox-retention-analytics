@@ -1,5 +1,7 @@
 # KKBox Subscription Retention Analytics
 
+<p align="center"><img src="docs/assets/header-doodle.png" alt="Doodle: a listener with headphones near an exit door, and a ringing phone: who is about to stop listening, and who is worth a call?" width="600"></p>
+
 An end-to-end retention case study on the [WSDM – KKBox Churn Prediction Challenge](https://www.kaggle.com/competitions/kkbox-churn-prediction-challenge) data: from a full-data quality audit to a defensible retention decision.
 
 **Live dashboard:** [https://kcaseymei.github.io/kkbox-retention-analytics/](https://kcaseymei.github.io/kkbox-retention-analytics/) (churn drivers, targeting at a fixed contact budget, an outreach planner, model monitoring, data quality, and the test plan; aggregated results only).
